@@ -1,174 +1,227 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=220&color=0D1117&text=MIR04ANGE&fontSize=90&fontColor=FF5722&fontAlignY=42&desc=JUNIOR%20SOFTWARE%20DEVELOPER&descSize=17&descColor=E6EDF3&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=220\&color=0D1117\&text=MIR04ANGE\&fontSize=90\&fontColor=FF5722\&fontAlignY=42\&desc=JUNIOR%20SOFTWARE%20DEVELOPER\&descSize=17\&descColor=E6EDF3\&descAlignY=65\&animation=fadeIn)" width="100%" />
+<div align="center">
 
-\<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0D1117&text=MIR04ANGE&fontSize=90&fontColor=FF5722&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20JAVA%20%7C%20ENGINEERING&descSize=15&descColor=E6EDF3&descAlignY=62&animation=fadeIn" width="100%" />
 
-**SOFTWARE DEVELOPMENT · JAVA · APPLICATION ARCHITECTURE**
+<br/>
 
-*Engineering practical solutions through code, logic and continuous improvement.*
+<a href="https://readme-typing-svg.herokuapp.com">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=FF5722&center=true&vCenter=true&width=650&lines=JAVA+%26+OBJECT-ORIENTED+PROGRAMMING;SOFTWARE+DESIGN+%26+ARCHITECTURE;BUILDING+APPLICATIONS+THAT+MATTER;ALWAYS+LEARNING.+ALWAYS+BUILDING." />
+</a>
 
-\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Mir04ange](https://github.com/Mir04ange)"> \<img src="[https://img.shields.io/badge/GitHub-Mir04ange-FF5722?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Mir04ange-FF5722?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="mailto\:miroslavblecha063\@gmail.com"> \<img src="[https://img.shields.io/badge/CONTACT-GET_IN_TOUCH-30363D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT-GET_IN_TOUCH-30363D?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="https://github.com/Mir04ange">
+<img src="https://img.shields.io/badge/GITHUB-MIR04ANGE-FF5722?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:miroslavblecha063@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-LET'S_TALK-30363D?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\</div>
+<br/><br/>
 
----
+**I BUILD SOFTWARE. I SOLVE PROBLEMS. I KEEP IMPROVING.**
 
-## 01 / ABOUT ME
-
-I'm a software development student focused on building applications, understanding software architecture and solving problems through programming.
-
-My primary focus is **Java and object-oriented programming**, where I enjoy designing structured applications, working with interfaces, managing application logic and exploring different architectural approaches.
-
-I also work with web technologies and databases, allowing me to approach development from multiple perspectives.
-
-I believe good software is not just about making something work. It's about understanding why it works, how it can be improved and how it will evolve over time.
-
-**What I bring to a development team:**
-
-- Analytical approach to problem-solving.
-- Understanding of object-oriented programming principles.
-- Ability to learn unfamiliar technologies and adapt.
-- Focus on readable, maintainable and efficient code.
-- Motivation to develop real-world software solutions.
+</div>
 
 ---
 
-## 02 / TECHNICAL EXPERTISE
+<h2 align="center">01 — WHO I AM</h2>
 
-### Programming
+I'm a software development student with a strong focus on **Java, application development and software engineering**.
 
-\<img src="[https://skillicons.dev/icons?i=java,js,ts,php](https://skillicons.dev/icons?i=java,js,ts,php)" />
+I enjoy understanding how systems work, designing structured solutions and turning ideas into functional applications.
 
-### Web Development
+My approach to development is built around three things:
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs](https://skillicons.dev/icons?i=html,css,react,nodejs)" />
+- **Understanding:** Knowing what I'm building and why.
+- **Engineering:** Writing structured, maintainable and efficient code.
+- **Growth:** Constantly expanding my knowledge and technical abilities.
 
-### Databases & Tools
-
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,idea,vscode](https://skillicons.dev/icons?i=mysql,git,github,idea,vscode)" />
-
-### Design & 3D
-
-\<img src="[https://skillicons.dev/icons?i=blender,ps,ai](https://skillicons.dev/icons?i=blender,ps,ai)" />
-
-### Development Focus
-
-| Area              | Focus                              |
-| ----------------- | ---------------------------------- |
-| Java              | OOP, application logic, interfaces |
-| Software Design   | UML, architecture, modularity      |
-| Web Development   | TypeScript, React, PHP             |
-| Databases         | SQL, MySQL, data structures        |
-| Development Tools | Git, GitHub, IntelliJ IDEA         |
+I'm interested in more than just one programming language. I enjoy exploring different technologies and understanding how they work together to create complete software solutions.
 
 ---
 
-## 03 / SELECTED PROJECTS
+<h2 align="center">02 — TECHNOLOGY STACK</h2>
 
-I believe projects are the best way to demonstrate technical knowledge. Here are some examples of my development work.
+<div align="center">
+
+**CORE PROGRAMMING**
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,php&theme=dark" />
+
+**WEB DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark" />
+
+**DATABASES & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,idea,vscode&theme=dark" />
+
+**DESIGN & 3D**
+
+<img src="https://skillicons.dev/icons?i=blender,ps,ai&theme=dark" />
+
+</div>
+
+---
+
+<h2 align="center">03 — WHAT I FOCUS ON</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### JAVA DEVELOPMENT
+
+- Object-oriented programming
+- Classes, interfaces and inheritance
+- Collections and data structures
+- Application logic
+- Software architecture
+
+</td>
+<td width="50%" valign="top">
+
+### SOFTWARE ENGINEERING
+
+- Modular application design
+- UML and system modeling
+- Clean code principles
+- Problem-solving
+- Performance and optimization
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### WEB TECHNOLOGIES
+
+- TypeScript
+- React
+- HTML & CSS
+- PHP
+- Backend fundamentals
+
+</td>
+<td width="50%" valign="top">
+
+### DATA & DEVELOPMENT TOOLS
+
+- SQL and MySQL
+- Git and GitHub
+- IntelliJ IDEA
+- Database design
+- Development workflows
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">04 — FEATURED PROJECTS</h2>
+
+<div align="center">
+
+*Real projects. Practical implementation. Continuous development.*
+
+</div>
 
 ### Smart Home Assistant
 
-**Java · OOP · Interfaces · Application Architecture**
+`JAVA` `OOP` `INTERFACES` `APPLICATION DESIGN`
 
-A modular smart-home application focused on object-oriented design and communication between different devices and services.
+A modular smart-home application focused on structured object-oriented design and communication between different devices and services.
 
-- Unified interfaces for different device types.
+- Unified interfaces for smart devices.
 - Modular application structure.
-- Smart lighting and thermostat functionality.
-- Extensible architecture for additional integrations.
+- Lighting and thermostat functionality.
+- Extensible design for future integrations.
 
-[View Repository →](https://github.com/Mir04ange/SOmeShitss)
+<div align="left">
+<a href="https://github.com/Mir04ange/SOmeShitss">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-FF5722?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</div>
 
 ### Software Design & UML
 
-**UML · Object-Oriented Design · System Modeling**
+`UML` `SYSTEM DESIGN` `OOP`
 
-Exploring how to translate application requirements into structured software designs.
+Exploring software architecture, object relationships and translating requirements into structured designs.
 
-- Class diagrams and object relationships.
-- Application structure and component organization.
-- Modeling software behavior and relationships.
+<a href="https://github.com/Mir04ange/UmlDiagram">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-FFB000?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
-[View Repository →](https://github.com/Mir04ange/UmlDiagram)
+### More development work
 
-### More Projects
-
-I'm continuously developing new applications and experimenting with different technologies.
-
-[Explore all repositories →](https://github.com/Mir04ange?tab=repositories)
+<a href="https://github.com/Mir04ange?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-30363D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
-## 04 / ENGINEERING MINDSET
+<h2 align="center">05 — GITHUB ANALYTICS</h2>
 
-| Principle       | My approach                                          |
-| --------------- | ---------------------------------------------------- |
-| Architecture    | Understand the system before implementing it.        |
-| Code Quality    | Prioritize clarity, maintainability and structure.   |
-| Problem Solving | Understand the root cause, not just the symptoms.    |
-| Performance     | Consider efficiency without sacrificing readability. |
-| Adaptability    | Learn new technologies and apply them in practice.   |
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mir04ange&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF5722&icon_color=FFB000&text_color=E6EDF3&rank_icon=github" />
 
-## 05 / GITHUB ACTIVITY
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mir04ange&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF5722&text_color=E6EDF3&langs_count=6" />
 
-\<div align="center">
+<br/><br/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Mir04ange&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF5722&icon_color=FFB000&text_color=E6EDF3&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Mir04ange\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=FF5722\&icon_color=FFB000\&text_color=E6EDF3\&rank_icon=github)" />
+<img width="90%" src="https://streak-stats.demolab.com?user=Mir04ange&hide_border=true&background=0D1117&ring=FF5722&fire=FFB000&currStreakLabel=FF5722&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFB000&dates=888888" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mir04ange&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF5722&text_color=E6EDF3&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=Mir04ange\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=FF5722\&text_color=E6EDF3\&langs_count=6)" />
+<br/>
 
-\<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mir04ange&bg_color=0D1117&color=E6EDF3&line=FF5722&point=FFB000&area=true&hide_border=true" width="100%" />
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=Mir04ange&hide_border=true&background=0D1117&ring=FF5722&fire=FFB000&currStreakLabel=FF5722&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFB000&dates=888888](https://streak-stats.demolab.com?user=Mir04ange\&hide_border=true\&background=0D1117\&ring=FF5722\&fire=FFB000\&currStreakLabel=FF5722\&sideLabels=E6EDF3\&currStreakNum=FFFFFF\&sideNums=FFB000\&dates=888888)" />
-
-\</div>
+</div>
 
 ---
 
-## 06 / CURRENTLY GROWING
+<h2 align="center">06 — CURRENT DIRECTION</h2>
 
-My development journey doesn't stop at one programming language.
+I'm continuously developing my skills in software engineering.
 
-I'm continuously expanding my knowledge in:
+Currently interested in:
 
-- Advanced Java and application architecture.
-- TypeScript and modern frontend development.
-- Database design and backend development.
-- Software engineering principles and design patterns.
+- Advanced Java development.
+- Application architecture and design patterns.
+- Modern frontend and backend technologies.
+- Database systems and data management.
 - Building complete applications from concept to implementation.
 
 ---
 
-## 07 / LET'S BUILD SOMETHING
+<h2 align="center">07 — LET'S CONNECT</h2>
 
-I'm interested in junior software development opportunities, internships, practical projects and collaboration with developers who value good engineering.
+<div align="center">
 
-I'm particularly interested in Java development, but I'm open to working with other technologies and expanding my expertise.
+**Looking for a motivated junior developer?**
 
-**Ready to learn. Ready to contribute. Focused on building better software.**
+I'm open to junior software development opportunities, internships, collaboration and challenging projects.
 
-\<br/>
+My primary focus is Java development, but I'm ready to work with different technologies, learn from experienced developers and contribute to real-world projects.
 
-\<div align="center">
+<br/>
 
-\<a href="mailto\:miroslavblecha063\@gmail.com">
-\<img src="[https://img.shields.io/badge/CONTACT_ME-FF5722?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT_ME-FF5722?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<a href="mailto:miroslavblecha063@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-FF5722?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<a href="[https://github.com/Mir04ange](https://github.com/Mir04ange)">
-\<img src="[https://img.shields.io/badge/EXPLORE_MY_GITHUB-30363D?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_GITHUB-30363D?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/Mir04ange">
+<img src="https://img.shields.io/badge/GITHUB-30363D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=90&color=0D1117&section=footer&text=MIR04ANGE&fontSize=28&fontColor=FF5722&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&height=90\&color=0D1117\&section=footer\&text=MIR04ANGE\&fontSize=28\&fontColor=FF5722\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0D1117&section=footer&text=MIR04ANGE&fontSize=32&fontColor=FF5722&animation=fadeIn" width="100%" />
 
-\<sub>BUILT WITH CURIOSITY. ENGINEERED WITH PURPOSE.\</sub>
+**ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.**
 
-\</div>
+</div>
